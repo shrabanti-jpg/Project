@@ -1,0 +1,5 @@
+{
+  "name": "dyte-react-1on1-sample",
+  "private": true,
+  "workspaces": ["server","client"]
+}

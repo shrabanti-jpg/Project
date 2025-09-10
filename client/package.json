@@ -1,0 +1,19 @@
+{
+  "name": "dyte-client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dytesdk/react-ui-kit": "^1.70.2",
+    "@dytesdk/react-web-core": "^1.36.15",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
